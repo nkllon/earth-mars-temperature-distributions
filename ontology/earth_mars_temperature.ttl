@@ -1,0 +1,77 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix emt:  <https://github.com/nkllon/earth-mars-temperature-distributions#> .
+
+emt:Body a rdfs:Class ;
+  rdfs:label "Celestial Body" .
+
+emt:Location a rdfs:Class ;
+  rdfs:label "Location" .
+
+emt:Dataset a rdfs:Class ;
+  rdfs:label "Dataset" .
+
+emt:Figure a rdfs:Class ;
+  rdfs:label "Figure" .
+
+emt:TemperatureObservation a rdfs:Class ;
+  rdfs:label "Temperature Observation" .
+
+emt:observedAt a rdf:Property ;
+  rdfs:label "observed at timestamp" ;
+  rdfs:domain emt:TemperatureObservation ;
+  rdfs:range xsd:dateTime .
+
+emt:hasValue a rdf:Property ;
+  rdfs:label "numeric value" ;
+  rdfs:domain emt:TemperatureObservation ;
+  rdfs:range xsd:double .
+
+emt:hasUnit a rdf:Property ;
+  rdfs:label "unit (QUDT)" ;
+  rdfs:domain emt:TemperatureObservation ;
+  rdfs:range qudt:Unit .
+
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix emt:  <https://github.com/nkllon/earth-mars-temperature-distributions#> .
+
+emt:Body a rdfs:Class ;
+  rdfs:label "Celestial Body" .
+
+emt:Location a rdfs:Class ;
+  rdfs:label "Location" .
+
+emt:Dataset a rdfs:Class ;
+  rdfs:label "Dataset" .
+
+emt:Figure a rdfs:Class ;
+  rdfs:label "Figure" .
+
+emt:TemperatureObservation a rdfs:Class ;
+  rdfs:label "Temperature Observation" .
+
+emt:observedAt a rdf:Property ;
+  rdfs:label "observed at timestamp" ;
+  rdfs:domain emt:TemperatureObservation ;
+  rdfs:range xsd:dateTime .
+
+emt:hasValue a rdf:Property ;
+  rdfs:label "numeric value" ;
+  rdfs:domain emt:TemperatureObservation ;
+  rdfs:range xsd:double .
+
+emt:hasUnit a rdf:Property ;
+  rdfs:label "unit (QUDT)" ;
+  rdfs:domain emt:TemperatureObservation ;
+  rdfs:range qudt:Unit .

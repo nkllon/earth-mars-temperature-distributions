@@ -1,0 +1,48 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix emt:  <https://github.com/nkllon/earth-mars-temperature-distributions#> .
+
+<https://github.com/nkllon/earth-mars-temperature-distributions#figure> a emt:Figure ;
+  dcterms:title "Earth vs. Mars Temperature Distributions (with real observations)" ;
+  dcterms:created "2025-12-03T21:40:12.417731+00:00"^^xsd:dateTime ;
+  prov:wasDerivedFrom <https://github.com/nkllon/earth-mars-temperature-distributions#dataset-nws-kmsp>, <https://github.com/nkllon/earth-mars-temperature-distributions#dataset-msl-rems> ;
+  dcterms:identifier "figures/earth_mars_temps.png" .
+
+<https://github.com/nkllon/earth-mars-temperature-distributions#dataset-nws-kmsp> a emt:Dataset ;
+  dcterms:source "https://api.weather.gov/stations/KMSP/observations?limit=48" ;
+  dcterms:title "NWS KMSP observations" ;
+  dcterms:description "Minneapolis high/low derived from recent observations" .
+
+<https://github.com/nkllon/earth-mars-temperature-distributions#dataset-msl-rems> a emt:Dataset ;
+  dcterms:source "https://mars.nasa.gov/rss/api/?feed=weather&category=msl&feedtype=json" ;
+  dcterms:title "NASA MSL/REMS" ;
+  dcterms:description "Curiosity high/low from feed or narrative fallback" .
+
+<https://github.com/nkllon/earth-mars-temperature-distributions#mpls-high> a emt:TemperatureObservation ;
+  emt:hasValue "-7.800"^^xsd:double ;
+  emt:hasUnit unit:DEG_C ;
+  emt:observedAt "2025-12-03T17:53:00+00:00" ;
+  prov:wasDerivedFrom <https://github.com/nkllon/earth-mars-temperature-distributions#dataset-nws-kmsp> .
+
+<https://github.com/nkllon/earth-mars-temperature-distributions#mpls-low> a emt:TemperatureObservation ;
+  emt:hasValue "-10.000"^^xsd:double ;
+  emt:hasUnit unit:DEG_C ;
+  emt:observedAt "2025-12-03T21:15:00+00:00" ;
+  prov:wasDerivedFrom <https://github.com/nkllon/earth-mars-temperature-distributions#dataset-nws-kmsp> .
+
+<https://github.com/nkllon/earth-mars-temperature-distributions#mars-high> a emt:TemperatureObservation ;
+  emt:hasValue "11.000"^^xsd:double ;
+  emt:hasUnit unit:DEG_C ;
+  emt:observedAt "2016-08-22T00:00:00+00:00" ;
+  prov:wasDerivedFrom <https://github.com/nkllon/earth-mars-temperature-distributions#dataset-msl-rems> .
+
+<https://github.com/nkllon/earth-mars-temperature-distributions#mars-low> a emt:TemperatureObservation ;
+  emt:hasValue "-100.000"^^xsd:double ;
+  emt:hasUnit unit:DEG_C ;
+  emt:observedAt "2024-09-08T00:00:00+00:00" ;
+  prov:wasDerivedFrom <https://github.com/nkllon/earth-mars-temperature-distributions#dataset-msl-rems> .

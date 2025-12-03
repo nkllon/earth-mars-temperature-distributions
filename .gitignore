@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+.env
+
+# uv
+uv.lock
+
+# Data and cache
+data/cache/
+
+# Figures
+figures/
+
+# OS
+.DS_Store
+
+
